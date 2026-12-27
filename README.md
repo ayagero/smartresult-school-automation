@@ -2,6 +2,23 @@
 
 **Automating repetitive student result processing and PDF generation.**
 
+## Application Preview
+
+### Application Running
+![SmartResult application running](screenshots/1.png)
+
+### Browser Automation
+![SmartResult browser automation](screenshots/2.png)
+
+### Generated Results Organisation
+![Organised student result PDFs](screenshots/3.png)
+
+### Sample Generated Result
+![Sample generated student result](screenshots/4.png)
+
+### Standalone Windows Application
+![SmartResult standalone Windows application](5.png)
+
 SmartResult is a Python-based Windows desktop application developed to simplify the process of retrieving and printing student academic results from a school portal.
 
 The project started with a practical challenge: manually accessing and printing individual student results was repetitive and time-consuming. SmartResult was developed to automate that workflow and organise the generated results into structured PDF files.
