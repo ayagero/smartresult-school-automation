@@ -68,7 +68,7 @@ Generated results follow a structured folder arrangement:
 
 ```text
 Documents/
-└── Alfurqan_Results/
+└── Results/
     └── 2026-2027_JSS Three A/
         └── First Term/
             ├── Student One.pdf
